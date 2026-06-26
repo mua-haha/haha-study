@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://10.108.6.59:5432/haha_study
+    username: postgres
+    password: root@1234
+    hikari:
+      connection-init-sql: SELECT 1
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+app:
+  jwt:
+    secret: haha-study-test-secret-key-2024!
+    expiration-ms: 86400000
+  upload:
+    dir: ./uploads
+  base-url: http://localhost:8080

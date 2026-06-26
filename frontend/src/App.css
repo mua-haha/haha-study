@@ -1,0 +1,202 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f5f7fa;
+}
+
+.editor-layout {
+  display: flex;
+  height: calc(100vh - 64px);
+  overflow: hidden;
+}
+
+.editor-layout .ant-layout-sider {
+  background: #fff;
+}
+
+.editor-canvas {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  background: #f5f5f5;
+}
+
+.editor-sidebar-right {
+  width: 320px;
+  border-left: 1px solid #f0f0f0;
+  background: #fff;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+/* Page transition animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.page-container {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d9d9d9;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #bfbfbf;
+}
+
+/* ===== Compact Tables ===== */
+.ant-table-wrapper {
+  border-radius: 8px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.ant-table {
+  font-size: 13px;
+}
+
+.ant-table-thead > tr > th,
+.ant-table-tbody > tr > td {
+  padding: 6px 8px !important;
+  font-size: 13px;
+}
+
+.ant-table-thead > tr > th {
+  background: #fafafa !important;
+  font-weight: 600;
+  font-size: 12px;
+  color: #595959;
+}
+
+.ant-table-tbody > tr > td {
+  border-bottom: 1px solid #f0f0f0 !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: #f0f5ff !important;
+}
+
+.ant-table-tbody > tr {
+  height: 40px;
+}
+
+/* ===== Compact Stat Cards ===== */
+.compact-card .ant-card-body {
+  padding: 12px 16px;
+}
+
+.compact-card .ant-statistic-title {
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+
+.compact-card .ant-statistic-content {
+  font-size: 20px;
+}
+
+.compact-card .ant-statistic-content-value {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ===== Compact Filter Bar ===== */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+/* ===== Compact Batch Bar ===== */
+.batch-bar {
+  margin-bottom: 8px;
+  padding: 6px 12px;
+  background: #fafafa;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+/* ===== Compact Page Header ===== */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+/* ===== Sidebar scrollable menu ===== */
+.ant-layout-sider .ant-menu {
+  overflow-y: auto;
+  overflow-x: hidden;
+  max-height: calc(100vh - 64px);
+}
+
+/* ===== Status badge pulse */
+@keyframes statusPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+
+.status-dot.green { background: #52c41a; }
+.status-dot.red { background: #ff4d4f; }
+.status-dot.blue { background: #1677ff; }
+.status-dot.orange { background: #faad14; }
+
+/* ===== Compact Modal ===== */
+.ant-modal .ant-modal-body {
+  padding: 16px;
+}
+
+/* ===== Compact Pagination ===== */
+.ant-pagination {
+  margin-top: 8px !important;
+}
+
+/* ===== Table full width ===== */
+.table-wrapper {
+  width: 100%;
+}
+
+.table-wrapper .ant-table-wrapper {
+  width: 100%;
+}
